@@ -1,0 +1,38 @@
+
+# Arduino and AVR build output
+build/
+*.hex
+*.elf
+*.bin
+*.o
+*.obj
+*.eep
+*.map
+*.d
+
+# OpenSCAD temporary files
+*.scad~
+*.stl~
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary and backup files
+*.tmp
+*.bak
+*~
+
+# Local secrets
+.env
+secrets.h
