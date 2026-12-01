@@ -4,6 +4,14 @@
 **Date:** 2026-11-30  
 **Status:** Preliminary investigation
 
+## Accompanying article
+
+The experimental setup, calibration jig, measurement
+methodology and interpretation of the results are
+documented in:
+
+[Characterising an SG90 Micro Servo](https://twan.sevriens.com/engineering/characterising-sg90-micro-servo.html)
+
 ## 1. Objective
 
 Before developing the mechanical structure and control software of the robot arm, the positioning characteristics of the selected servo motor need to be understood.
