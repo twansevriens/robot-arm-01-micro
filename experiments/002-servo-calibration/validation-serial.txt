@@ -1,0 +1,398 @@
+Reference: 1500 us
+
+=== Servo calibration validation ===
+Total measurements: 72
+Enter measured scale angle.
+S = Skip measurement
+X = Abort validation
+
+Automatic validation selected.
+AUTO,measurement,mode,repetition,direction,target_deg,command_deg,pulse_us,move_ms,sample_ms
+Preparing synchronisation...
+Mode: M0 | Target: -50.00 deg | Command: -50.00 deg | Pulse: 1111 us
+SYNC,1,-50.00,3022
+Mode: M0 | Target: 50.00 deg | Command: 50.00 deg | Pulse: 1889 us
+SYNC,2,50.00,4022
+Mode: M0 | Target: -50.00 deg | Command: -50.00 deg | Pulse: 1111 us
+SYNC,3,-50.00,5022
+Mode: M0 | Target: 50.00 deg | Command: 50.00 deg | Pulse: 1889 us
+SYNC,4,50.00,6022
+
+=== New sweep ===
+Mode: M0
+Repetition: 1/2
+Direction: increasing
+Prepositioning: -60.00
+Mode: M0 | Target: -60.00 deg | Command: -60.00 deg | Pulse: 1033 us
+
+Measurement: 1/72
+Mode: M0 | Target: -55.00 deg | Command: -55.00 deg | Pulse: 1072 us
+AUTO,1,M0,1,increasing,-55.00,-55.0000,1072,8533,10533
+
+Measurement: 2/72
+Mode: M0 | Target: -35.00 deg | Command: -35.00 deg | Pulse: 1228 us
+AUTO,2,M0,1,increasing,-35.00,-35.0000,1228,11045,13045
+
+Measurement: 3/72
+Mode: M0 | Target: -15.00 deg | Command: -15.00 deg | Pulse: 1383 us
+AUTO,3,M0,1,increasing,-15.00,-15.0000,1383,13557,15557
+
+Measurement: 4/72
+Mode: M0 | Target: 15.00 deg | Command: 15.00 deg | Pulse: 1617 us
+AUTO,4,M0,1,increasing,15.00,15.0000,1617,16069,18069
+
+Measurement: 5/72
+Mode: M0 | Target: 35.00 deg | Command: 35.00 deg | Pulse: 1772 us
+AUTO,5,M0,1,increasing,35.00,35.0000,1772,18580,20580
+
+Measurement: 6/72
+Mode: M0 | Target: 55.00 deg | Command: 55.00 deg | Pulse: 1928 us
+AUTO,6,M0,1,increasing,55.00,55.0000,1928,21091,23091
+
+=== New sweep ===
+Mode: M0
+Repetition: 1/2
+Direction: decreasing
+Prepositioning: 60.00
+Mode: M0 | Target: 60.00 deg | Command: 60.00 deg | Pulse: 1967 us
+
+Measurement: 7/72
+Mode: M0 | Target: 55.00 deg | Command: 55.00 deg | Pulse: 1928 us
+AUTO,7,M0,1,decreasing,55.00,55.0000,1928,25103,27103
+
+Measurement: 8/72
+Mode: M0 | Target: 35.00 deg | Command: 35.00 deg | Pulse: 1772 us
+AUTO,8,M0,1,decreasing,35.00,35.0000,1772,27614,29614
+
+Measurement: 9/72
+Mode: M0 | Target: 15.00 deg | Command: 15.00 deg | Pulse: 1617 us
+AUTO,9,M0,1,decreasing,15.00,15.0000,1617,30125,32125
+
+Measurement: 10/72
+Mode: M0 | Target: -15.00 deg | Command: -15.00 deg | Pulse: 1383 us
+AUTO,10,M0,1,decreasing,-15.00,-15.0000,1383,32637,34637
+
+Measurement: 11/72
+Mode: M0 | Target: -35.00 deg | Command: -35.00 deg | Pulse: 1228 us
+AUTO,11,M0,1,decreasing,-35.00,-35.0000,1228,35149,37149
+
+Measurement: 12/72
+Mode: M0 | Target: -55.00 deg | Command: -55.00 deg | Pulse: 1072 us
+AUTO,12,M0,1,decreasing,-55.00,-55.0000,1072,37661,39661
+
+=== New sweep ===
+Mode: M0
+Repetition: 2/2
+Direction: increasing
+Prepositioning: -60.00
+Mode: M0 | Target: -60.00 deg | Command: -60.00 deg | Pulse: 1033 us
+
+Measurement: 13/72
+Mode: M0 | Target: -55.00 deg | Command: -55.00 deg | Pulse: 1072 us
+AUTO,13,M0,2,increasing,-55.00,-55.0000,1072,41673,43673
+
+Measurement: 14/72
+Mode: M0 | Target: -35.00 deg | Command: -35.00 deg | Pulse: 1228 us
+AUTO,14,M0,2,increasing,-35.00,-35.0000,1228,44185,46185
+
+Measurement: 15/72
+Mode: M0 | Target: -15.00 deg | Command: -15.00 deg | Pulse: 1383 us
+AUTO,15,M0,2,increasing,-15.00,-15.0000,1383,46697,48697
+
+Measurement: 16/72
+Mode: M0 | Target: 15.00 deg | Command: 15.00 deg | Pulse: 1617 us
+AUTO,16,M0,2,increasing,15.00,15.0000,1617,49209,51209
+
+Measurement: 17/72
+Mode: M0 | Target: 35.00 deg | Command: 35.00 deg | Pulse: 1772 us
+AUTO,17,M0,2,increasing,35.00,35.0000,1772,51720,53720
+
+Measurement: 18/72
+Mode: M0 | Target: 55.00 deg | Command: 55.00 deg | Pulse: 1928 us
+AUTO,18,M0,2,increasing,55.00,55.0000,1928,54231,56231
+
+=== New sweep ===
+Mode: M0
+Repetition: 2/2
+Direction: decreasing
+Prepositioning: 60.00
+Mode: M0 | Target: 60.00 deg | Command: 60.00 deg | Pulse: 1967 us
+
+Measurement: 19/72
+Mode: M0 | Target: 55.00 deg | Command: 55.00 deg | Pulse: 1928 us
+AUTO,19,M0,2,decreasing,55.00,55.0000,1928,58243,60243
+
+Measurement: 20/72
+Mode: M0 | Target: 35.00 deg | Command: 35.00 deg | Pulse: 1772 us
+AUTO,20,M0,2,decreasing,35.00,35.0000,1772,60754,62754
+
+Measurement: 21/72
+Mode: M0 | Target: 15.00 deg | Command: 15.00 deg | Pulse: 1617 us
+AUTO,21,M0,2,decreasing,15.00,15.0000,1617,63265,65265
+
+Measurement: 22/72
+Mode: M0 | Target: -15.00 deg | Command: -15.00 deg | Pulse: 1383 us
+AUTO,22,M0,2,decreasing,-15.00,-15.0000,1383,65777,67777
+
+Measurement: 23/72
+Mode: M0 | Target: -35.00 deg | Command: -35.00 deg | Pulse: 1228 us
+AUTO,23,M0,2,decreasing,-35.00,-35.0000,1228,68289,70289
+
+Measurement: 24/72
+Mode: M0 | Target: -55.00 deg | Command: -55.00 deg | Pulse: 1072 us
+AUTO,24,M0,2,decreasing,-55.00,-55.0000,1072,70801,72801
+
+=== New sweep ===
+Mode: M1
+Repetition: 1/2
+Direction: increasing
+Prepositioning: -60.00
+Mode: M1 | Target: -60.00 deg | Command: -72.95 deg | Pulse: 933 us
+
+Measurement: 25/72
+Mode: M1 | Target: -55.00 deg | Command: -66.79 deg | Pulse: 980 us
+AUTO,25,M1,1,increasing,-55.00,-66.7935,980,74813,76813
+
+Measurement: 26/72
+Mode: M1 | Target: -35.00 deg | Command: -42.16 deg | Pulse: 1172 us
+AUTO,26,M1,1,increasing,-35.00,-42.1558,1172,77325,79325
+
+Measurement: 27/72
+Mode: M1 | Target: -15.00 deg | Command: -17.52 deg | Pulse: 1364 us
+AUTO,27,M1,1,increasing,-15.00,-17.5181,1364,79837,81837
+
+Measurement: 28/72
+Mode: M1 | Target: 15.00 deg | Command: 19.44 deg | Pulse: 1651 us
+AUTO,28,M1,1,increasing,15.00,19.4384,1651,82349,84349
+
+Measurement: 29/72
+Mode: M1 | Target: 35.00 deg | Command: 44.08 deg | Pulse: 1843 us
+AUTO,29,M1,1,increasing,35.00,44.0761,1843,84860,86860
+
+Measurement: 30/72
+Mode: M1 | Target: 55.00 deg | Command: 68.71 deg | Pulse: 2034 us
+AUTO,30,M1,1,increasing,55.00,68.7138,2034,87371,89371
+
+=== New sweep ===
+Mode: M1
+Repetition: 1/2
+Direction: decreasing
+Prepositioning: 60.00
+Mode: M1 | Target: 60.00 deg | Command: 74.87 deg | Pulse: 2082 us
+
+Measurement: 31/72
+Mode: M1 | Target: 55.00 deg | Command: 68.71 deg | Pulse: 2034 us
+AUTO,31,M1,1,decreasing,55.00,68.7138,2034,91383,93383
+
+Measurement: 32/72
+Mode: M1 | Target: 35.00 deg | Command: 44.08 deg | Pulse: 1843 us
+AUTO,32,M1,1,decreasing,35.00,44.0761,1843,93894,95894
+
+Measurement: 33/72
+Mode: M1 | Target: 15.00 deg | Command: 19.44 deg | Pulse: 1651 us
+AUTO,33,M1,1,decreasing,15.00,19.4384,1651,96405,98405
+
+Measurement: 34/72
+Mode: M1 | Target: -15.00 deg | Command: -17.52 deg | Pulse: 1364 us
+AUTO,34,M1,1,decreasing,-15.00,-17.5181,1364,98917,100917
+
+Measurement: 35/72
+Mode: M1 | Target: -35.00 deg | Command: -42.16 deg | Pulse: 1172 us
+AUTO,35,M1,1,decreasing,-35.00,-42.1558,1172,101429,103429
+
+Measurement: 36/72
+Mode: M1 | Target: -55.00 deg | Command: -66.79 deg | Pulse: 980 us
+AUTO,36,M1,1,decreasing,-55.00,-66.7935,980,103941,105941
+
+=== New sweep ===
+Mode: M1
+Repetition: 2/2
+Direction: increasing
+Prepositioning: -60.00
+Mode: M1 | Target: -60.00 deg | Command: -72.95 deg | Pulse: 933 us
+
+Measurement: 37/72
+Mode: M1 | Target: -55.00 deg | Command: -66.79 deg | Pulse: 980 us
+AUTO,37,M1,2,increasing,-55.00,-66.7935,980,107953,109953
+
+Measurement: 38/72
+Mode: M1 | Target: -35.00 deg | Command: -42.16 deg | Pulse: 1172 us
+AUTO,38,M1,2,increasing,-35.00,-42.1558,1172,110465,112465
+
+Measurement: 39/72
+Mode: M1 | Target: -15.00 deg | Command: -17.52 deg | Pulse: 1364 us
+AUTO,39,M1,2,increasing,-15.00,-17.5181,1364,112977,114977
+
+Measurement: 40/72
+Mode: M1 | Target: 15.00 deg | Command: 19.44 deg | Pulse: 1651 us
+AUTO,40,M1,2,increasing,15.00,19.4384,1651,115489,117489
+
+Measurement: 41/72
+Mode: M1 | Target: 35.00 deg | Command: 44.08 deg | Pulse: 1843 us
+AUTO,41,M1,2,increasing,35.00,44.0761,1843,118000,120000
+
+Measurement: 42/72
+Mode: M1 | Target: 55.00 deg | Command: 68.71 deg | Pulse: 2034 us
+AUTO,42,M1,2,increasing,55.00,68.7138,2034,120511,122511
+
+=== New sweep ===
+Mode: M1
+Repetition: 2/2
+Direction: decreasing
+Prepositioning: 60.00
+Mode: M1 | Target: 60.00 deg | Command: 74.87 deg | Pulse: 2082 us
+
+Measurement: 43/72
+Mode: M1 | Target: 55.00 deg | Command: 68.71 deg | Pulse: 2034 us
+AUTO,43,M1,2,decreasing,55.00,68.7138,2034,124523,126523
+
+Measurement: 44/72
+Mode: M1 | Target: 35.00 deg | Command: 44.08 deg | Pulse: 1843 us
+AUTO,44,M1,2,decreasing,35.00,44.0761,1843,127034,129034
+
+Measurement: 45/72
+Mode: M1 | Target: 15.00 deg | Command: 19.44 deg | Pulse: 1651 us
+AUTO,45,M1,2,decreasing,15.00,19.4384,1651,129545,131545
+
+Measurement: 46/72
+Mode: M1 | Target: -15.00 deg | Command: -17.52 deg | Pulse: 1364 us
+AUTO,46,M1,2,decreasing,-15.00,-17.5181,1364,132057,134057
+
+Measurement: 47/72
+Mode: M1 | Target: -35.00 deg | Command: -42.16 deg | Pulse: 1172 us
+AUTO,47,M1,2,decreasing,-35.00,-42.1558,1172,134569,136569
+
+Measurement: 48/72
+Mode: M1 | Target: -55.00 deg | Command: -66.79 deg | Pulse: 980 us
+AUTO,48,M1,2,decreasing,-55.00,-66.7935,980,137081,139081
+
+=== New sweep ===
+Mode: M2
+Repetition: 1/2
+Direction: increasing
+Prepositioning: -60.00
+Mode: M2 | Target: -60.00 deg | Command: -71.52 deg | Pulse: 944 us
+
+Measurement: 49/72
+Mode: M2 | Target: -55.00 deg | Command: -65.71 deg | Pulse: 989 us
+AUTO,49,M2,1,increasing,-55.00,-65.7143,989,141093,143093
+
+Measurement: 50/72
+Mode: M2 | Target: -35.00 deg | Command: -42.50 deg | Pulse: 1169 us
+AUTO,50,M2,1,increasing,-35.00,-42.5000,1169,143605,145605
+
+Measurement: 51/72
+Mode: M2 | Target: -15.00 deg | Command: -18.48 deg | Pulse: 1356 us
+AUTO,51,M2,1,increasing,-15.00,-18.4848,1356,146117,148117
+
+Measurement: 52/72
+Mode: M2 | Target: 15.00 deg | Command: 19.03 deg | Pulse: 1648 us
+AUTO,52,M2,1,increasing,15.00,19.0323,1648,148629,150629
+
+Measurement: 53/72
+Mode: M2 | Target: 35.00 deg | Command: 43.55 deg | Pulse: 1839 us
+AUTO,53,M2,1,increasing,35.00,43.5484,1839,151140,153140
+
+Measurement: 54/72
+Mode: M2 | Target: 55.00 deg | Command: 69.33 deg | Pulse: 2039 us
+AUTO,54,M2,1,increasing,55.00,69.3333,2039,153651,155651
+
+=== New sweep ===
+Mode: M2
+Repetition: 1/2
+Direction: decreasing
+Prepositioning: 60.00
+Mode: M2 | Target: 60.00 deg | Command: 76.92 deg | Pulse: 2098 us
+
+Measurement: 55/72
+Mode: M2 | Target: 55.00 deg | Command: 69.33 deg | Pulse: 2039 us
+AUTO,55,M2,1,decreasing,55.00,69.3333,2039,157663,159663
+
+Measurement: 56/72
+Mode: M2 | Target: 35.00 deg | Command: 43.55 deg | Pulse: 1839 us
+AUTO,56,M2,1,decreasing,35.00,43.5484,1839,160174,162174
+
+Measurement: 57/72
+Mode: M2 | Target: 15.00 deg | Command: 19.03 deg | Pulse: 1648 us
+AUTO,57,M2,1,decreasing,15.00,19.0323,1648,162685,164685
+
+Measurement: 58/72
+Mode: M2 | Target: -15.00 deg | Command: -18.48 deg | Pulse: 1356 us
+AUTO,58,M2,1,decreasing,-15.00,-18.4848,1356,165197,167197
+
+Measurement: 59/72
+Mode: M2 | Target: -35.00 deg | Command: -42.50 deg | Pulse: 1169 us
+AUTO,59,M2,1,decreasing,-35.00,-42.5000,1169,167709,169709
+
+Measurement: 60/72
+Mode: M2 | Target: -55.00 deg | Command: -65.71 deg | Pulse: 989 us
+AUTO,60,M2,1,decreasing,-55.00,-65.7143,989,170221,172221
+
+=== New sweep ===
+Mode: M2
+Repetition: 2/2
+Direction: increasing
+Prepositioning: -60.00
+Mode: M2 | Target: -60.00 deg | Command: -71.52 deg | Pulse: 944 us
+
+Measurement: 61/72
+Mode: M2 | Target: -55.00 deg | Command: -65.71 deg | Pulse: 989 us
+AUTO,61,M2,2,increasing,-55.00,-65.7143,989,174233,176233
+
+Measurement: 62/72
+Mode: M2 | Target: -35.00 deg | Command: -42.50 deg | Pulse: 1169 us
+AUTO,62,M2,2,increasing,-35.00,-42.5000,1169,176745,178745
+
+Measurement: 63/72
+Mode: M2 | Target: -15.00 deg | Command: -18.48 deg | Pulse: 1356 us
+AUTO,63,M2,2,increasing,-15.00,-18.4848,1356,179257,181257
+
+Measurement: 64/72
+Mode: M2 | Target: 15.00 deg | Command: 19.03 deg | Pulse: 1648 us
+AUTO,64,M2,2,increasing,15.00,19.0323,1648,181769,183769
+
+Measurement: 65/72
+Mode: M2 | Target: 35.00 deg | Command: 43.55 deg | Pulse: 1839 us
+AUTO,65,M2,2,increasing,35.00,43.5484,1839,184280,186280
+
+Measurement: 66/72
+Mode: M2 | Target: 55.00 deg | Command: 69.33 deg | Pulse: 2039 us
+AUTO,66,M2,2,increasing,55.00,69.3333,2039,186791,188791
+
+=== New sweep ===
+Mode: M2
+Repetition: 2/2
+Direction: decreasing
+Prepositioning: 60.00
+Mode: M2 | Target: 60.00 deg | Command: 76.92 deg | Pulse: 2098 us
+
+Measurement: 67/72
+Mode: M2 | Target: 55.00 deg | Command: 69.33 deg | Pulse: 2039 us
+AUTO,67,M2,2,decreasing,55.00,69.3333,2039,190803,192803
+
+Measurement: 68/72
+Mode: M2 | Target: 35.00 deg | Command: 43.55 deg | Pulse: 1839 us
+AUTO,68,M2,2,decreasing,35.00,43.5484,1839,193314,195314
+
+Measurement: 69/72
+Mode: M2 | Target: 15.00 deg | Command: 19.03 deg | Pulse: 1648 us
+AUTO,69,M2,2,decreasing,15.00,19.0323,1648,195825,197825
+
+Measurement: 70/72
+Mode: M2 | Target: -15.00 deg | Command: -18.48 deg | Pulse: 1356 us
+AUTO,70,M2,2,decreasing,-15.00,-18.4848,1356,198337,200337
+
+Measurement: 71/72
+Mode: M2 | Target: -35.00 deg | Command: -42.50 deg | Pulse: 1169 us
+AUTO,71,M2,2,decreasing,-35.00,-42.5000,1169,200849,202849
+
+Measurement: 72/72
+Mode: M2 | Target: -55.00 deg | Command: -65.71 deg | Pulse: 989 us
+AUTO,72,M2,2,decreasing,-55.00,-65.7143,989,203361,205361
+
+=== Validation completed ===
+Processed: 72
+Recorded: 72
+Skipped: 0
+Servo remains at current position.
+Manual control restored.
