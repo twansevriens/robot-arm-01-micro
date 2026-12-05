@@ -1,5 +1,7 @@
 #include <ESP32Servo.h>
 #include "calibration.h"
+#include "validation.h"
+#include "timing-test.h"
 
 Servo joint1;
 
@@ -93,6 +95,11 @@ void printMenu() {
     Serial.println("Enter target angle:");
     Serial.println("-60.0 to +60.0 degrees");
     Serial.println();
+    Serial.println("T  : Start validation experiment");
+    Serial.println("X  : Abort validation experiment");
+    Serial.println("S  : Skip current measurement");
+    Serial.println("Y  : Start automatic timing test");
+    Serial.println("A  : Automatic video validation");
 }
 
 
@@ -116,6 +123,9 @@ void setup() {
 
 void loop() {
 
+    updateValidation();
+    updateTimingTest();
+
     if (!Serial.available()) {
         return;
     }
@@ -126,6 +136,38 @@ void loop() {
     input.toUpperCase();
 
     if (input.length() == 0) {
+        return;
+    }
+
+    // Route input to validation module
+    if (validationActive()) {
+
+        handleValidationInput(input);
+        return;
+    }
+
+    if (timingTestActive()) {
+
+        handleTimingTestInput(input);
+        return;
+    }
+
+    // Start validation experiment
+    if (input == "T") {
+
+        startValidation();
+        return;
+    }
+
+    if (input == "A") {
+
+        startValidation(true);
+        return;
+    }
+
+    if (input == "Y") {
+
+        startTimingTest();
         return;
     }
 
